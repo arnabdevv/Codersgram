@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Auth System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-wrapper">
+        <div class="auth-content signup-content">
+          <div class="auth-header">
+            <h1>Create Account</h1>
+            <p>Join us today to get started</p>
+          </div>
+
+          <form id="signupForm" class="auth-form" action="index.html">
+            <div class="form-group">
+              <label for="signupName">Full Name</label>
+              <input
+                type="text"
+                id="signupName"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="signupEmail">Email Address</label>
+              <input
+                type="email"
+                id="signupEmail"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="signupPassword">Password</label>
+              <div class="password-input-group">
+                <input
+                  type="password"
+                  id="signupPassword"
+                  name="password"
+                  placeholder="Create a strong password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  id="toggleSignupPassword"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                    ></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </button>
+              </div>
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="signupConfirm">Confirm Password</label>
+              <div class="password-input-group">
+                <input
+                  type="password"
+                  id="signupConfirm"
+                  name="confirm"
+                  placeholder="Confirm your password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  id="toggleConfirmPassword"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                    ></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </button>
+              </div>
+              <span class="error-message"></span>
+            </div>
+
+            <label class="checkbox-label">
+              <input type="checkbox" id="agreeTerms" required />
+              <span>I agree to the Terms and Conditions</span>
+            </label>
+
+            <button type="submit" class="auth-btn">Create Account</button>
+          </form>
+
+          <div class="auth-footer">
+            <p>
+              Already have an account?
+              <a href="index.html" class="auth-link">Login</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="auth-illustration">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop
+                  offset="0%"
+                  style="stop-color: #f093fb; stop-opacity: 1"
+                />
+                <stop
+                  offset="100%"
+                  style="stop-color: #f5576c; stop-opacity: 1"
+                />
+              </linearGradient>
+            </defs>
+            <circle
+              cx="200"
+              cy="200"
+              r="150"
+              fill="url(#grad2)"
+              opacity="0.1"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="100"
+              fill="url(#grad2)"
+              opacity="0.15"
+            />
+            <path
+              d="M 200 100 Q 270 130 280 200 Q 270 270 200 300 Q 130 270 120 200 Q 130 130 200 100"
+              fill="url(#grad2)"
+              opacity="0.2"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

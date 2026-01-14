@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Auth System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-wrapper">
+        <div class="auth-content login-content">
+          <div class="auth-header">
+            <h1>Welcome Back</h1>
+            <p>Login to your account</p>
+          </div>
+
+          <form id="loginForm" class="auth-form" action="profile.html">
+            <div class="form-group">
+              <label for="loginEmail">Email Address</label>
+              <input
+                type="email"
+                id="loginEmail"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <div class="password-input-group">
+                <input
+                  type="password"
+                  id="loginPassword"
+                  name="password"
+                  placeholder="Enter your password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  id="toggleLoginPassword"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                    ></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </button>
+              </div>
+              <span class="error-message"></span>
+            </div>
+
+            <a href="forgot-password.html" class="forgot-password-link"
+              >Forgot Password?</a
+            >
+
+            <button type="submit" class="auth-btn">Login</button>
+          </form>
+
+          <div class="auth-footer">
+            <p>
+              Don't have an account?
+              <a href="signup.html" class="auth-link">Sign up</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="auth-illustration">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop
+                  offset="0%"
+                  style="stop-color: #667eea; stop-opacity: 1"
+                />
+                <stop
+                  offset="100%"
+                  style="stop-color: #764ba2; stop-opacity: 1"
+                />
+              </linearGradient>
+            </defs>
+            <circle
+              cx="200"
+              cy="200"
+              r="150"
+              fill="url(#grad1)"
+              opacity="0.1"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="100"
+              fill="url(#grad1)"
+              opacity="0.15"
+            />
+            <path
+              d="M 200 100 Q 270 130 280 200 Q 270 270 200 300 Q 130 270 120 200 Q 130 130 200 100"
+              fill="url(#grad1)"
+              opacity="0.2"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const loginForm = document.getElementById("loginForm");
+      const passwordError = document
+        .getElementById("loginPassword")
+        .closest(".form-group")
+        .querySelector(".error-message");
+
+      loginForm.addEventListener("submit", (e) => {
+        e.preventDefault(); // Prevent default form submission
+        const email = document.getElementById("loginEmail").value;
+        const password = document.getElementById("loginPassword").value;
+
+        if (email === "test@codersgram.com" && password === "test") {
+          window.location.href = "profile.html";
+        } else {
+          passwordError.textContent = "Wrong email or password";
+        }
+      });
+    </script>
+  </body>
+</html>

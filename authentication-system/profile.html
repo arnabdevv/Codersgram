@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Auth System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-container profile-container">
+      <div class="profile-header">
+        <h1>My Profile</h1>
+        <a
+          href="index.html"
+          class="logout-btn"
+          style="text-decoration: none; text-align: center"
+          >Logout</a
+        >
+      </div>
+
+      <div class="profile-wrapper">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <span id="avatarInitial">C</span>
+          </div>
+
+          <div class="profile-info">
+            <div class="info-group">
+              <label>Full Name</label>
+              <p id="profileName">Codersgram</p>
+            </div>
+
+            <div class="info-group">
+              <label>Email Address</label>
+              <p id="profileEmail">test@codersgram.com</p>
+            </div>
+
+            <div class="info-group">
+              <label>Account Created</label>
+              <p id="profileCreated">Jan 14, 2026</p>
+            </div>
+
+            <div class="info-group">
+              <label>Status</label>
+              <p class="status-badge">Active</p>
+            </div>
+          </div>
+
+          <button id="editProfileBtn" class="edit-btn">Edit Profile</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
